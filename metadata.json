@@ -1,0 +1,6 @@
+{
+  "name": "Dream Travel",
+  "description": "سامانه آنلاین شرکت سیاحتی و خدمات مهاجرتی رویای سفر - ارائه دهنده خدمات اخذ ویزه، پاسپورت، بورسیه های تحصیلی، تکت پرواز و تورهای گردشگری",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
